@@ -14,6 +14,8 @@ Complete guide (landing page + walkthrough): **https://inematds.github.io/atende
 
 🎬 Explainer video (2 min 37 s, in Portuguese): **https://inematds.github.io/atende-leads/videos/** · [YouTube](https://www.youtube.com/watch?v=-6VKlGAYwKY)
 
+🎬 New video (version 1.12.8): https://www.youtube.com/watch?v=T21UZMvBfvU
+
 **WhatsApp lead** handling with an agent that replies, qualifies leads, and forwards them to the **available team member** via Telegram, with all the details and a button to call. Python 3 using only the standard library, SQLite for state, Docker for VPS deployment. Open source, version `1.11.8`.
 
 ## What it does
