@@ -1,0 +1,45 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "_4qv8UQzv8A",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Seu cliente do WhatsApp esfria esperando? Um robô grátis atende e chama a sua equipe #shorts",
+   "data": "2026-12-14",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "fm2Ud_G5Y0U",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Agente de WhatsApp atende e qualifica leads com apoio da equipe no Telegram",
+   "data": "2026-11-06",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "-6VKlGAYwKY",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Agente no WhatsApp atende e qualifica leads e chama sua equipe no Telegram",
+   "data": "2026-11-05",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "T21UZMvBfvU",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "",
+   "data": "",
+   "canal": "",
+   "fonte": "pagina"
+  }
+ ]
+}
